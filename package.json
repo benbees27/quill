@@ -1,0 +1,14 @@
+{
+  "name": "quill-lang",
+  "version": "0.1.0",
+  "description": "A small dynamic language: Pratt parser, single-pass bytecode compiler and a stack VM with closures. Runs in Node and the browser.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "quill": "bin/quill.js" },
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "repl": "node bin/quill.js",
+    "playground": "python -m http.server 8790 --bind 127.0.0.1"
+  }
+}

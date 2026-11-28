@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>quill playground</title>
+  <link rel="stylesheet" href="playground.css">
+</head>
+<body>
+  <header>
+    <div class="brand">quill<span>a small language with a bytecode VM</span></div>
+    <div class="controls">
+      <label class="sr-only" for="example">Example</label>
+      <select id="example">
+        <option value="tour">Tour</option>
+        <option value="closures">Closures</option>
+        <option value="life">Game of Life</option>
+        <option value="primes">Prime sieve</option>
+        <option value="quicksort">Quicksort</option>
+        <option value="fib">fib benchmark</option>
+        <option value="errors">Error traces</option>
+      </select>
+      <button id="share" class="ghost" title="Copy a link to this program">Share</button>
+      <button id="run" title="Run (Ctrl+Enter)">Run ▸</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="editor" aria-label="Editor">
+      <pre id="gutter" aria-hidden="true"></pre>
+      <textarea id="source" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="quill source code"></textarea>
+    </section>
+
+    <section class="panel">
+      <nav role="tablist" aria-label="Views">
+        <button role="tab" aria-selected="true" data-view="output">Output</button>
+        <button role="tab" aria-selected="false" data-view="bytecode">Bytecode</button>
+        <button role="tab" aria-selected="false" data-view="tokens">Tokens</button>
+        <button role="tab" aria-selected="false" data-view="ast">AST</button>
+      </nav>
+      <pre id="view" role="tabpanel" tabindex="0"></pre>
+      <footer id="status">Ctrl+Enter to run</footer>
+    </section>
+  </main>
+
+  <script type="module" src="playground.js"></script>
+</body>
+</html>
