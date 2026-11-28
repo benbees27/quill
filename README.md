@@ -1,4 +1,5 @@
 # quill
+**Live: [https://benbees27.github.io/quill/](https://benbees27.github.io/quill/)**
 
 A small dynamic programming language, built from scratch: **lexer → Pratt parser → single-pass bytecode compiler → stack-based virtual machine**, with real closures. About 1,200 lines of dependency-free JavaScript that run unchanged in Node (CLI + REPL) and in the browser (playground).
 
